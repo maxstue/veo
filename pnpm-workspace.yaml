@@ -11,29 +11,29 @@ onlyBuiltDependencies:
   - workerd
 catalog:
   '@csmith/release-it-calver-plugin': 2026.9.0
-  '@babel/core': 8.1.5
+  '@babel/core': 8.1.8
   '@base-ui/react': 1.9.0
   '@better-auth/drizzle-adapter': 1.7.30
-  '@cloudflare/vite-plugin': 1.72.1
-  '@cloudflare/workers-types': 5.20261207.1
-  '@fontsource-variable/inter': 5.3.1
+  '@cloudflare/vite-plugin': 1.72.2
+  '@cloudflare/workers-types': 5.20261216.1
+  '@fontsource-variable/inter': 5.3.2
   '@fontsource-variable/space-grotesk': 5.3.1
-  '@playwright/test': 1.65.2
+  '@playwright/test': 1.66.0
   '@rolldown/plugin-babel': ^0.3.2
-  '@sentry/cloudflare': 11.24.0
-  '@sentry/tanstackstart-react': 11.24.0
+  '@sentry/cloudflare': 11.28.0
+  '@sentry/tanstackstart-react': 11.28.0
   '@tailwindcss/typography': 0.5.20
   '@tailwindcss/vite': 4.3.5
-  '@tanstack/devtools-vite': 0.8.7
+  '@tanstack/devtools-vite': 0.8.8
   '@tanstack/eslint-plugin-router': ^1.163.0
-  '@tanstack/react-devtools': 0.10.15
+  '@tanstack/react-devtools': 0.10.17
   '@tanstack/react-router': 1.171.0
   '@tanstack/react-router-devtools': 1.167.5
   '@tanstack/react-start': 1.170.1
   '@tanstack/router-cli': 1.168.2
-  '@types/node': 26.6.11
+  '@types/node': 26.6.12
   '@types/babel__core': 7.20.5
-  '@types/react': 19.3.3
+  '@types/react': 19.3.4
   '@types/react-dom': 19.3.0
   '@vitejs/plugin-react': 6.3.1
   '@vitest/coverage-v8': 5.1.2
@@ -45,21 +45,21 @@ catalog:
   drizzle-kit: 0.31.11
   drizzle-orm: 0.45.4
   eslint-plugin-react-hooks: ^7.1.1
-  immer: 11.2.14
-  lucide-react: 1.89.0
+  immer: 11.2.15
+  lucide-react: 1.94.0
   nyc: ^18.0.0
   react: 19.3.1
   react-dom: 19.3.1
-  release-it: 21.2.0
+  release-it: 21.3.0
   shadcn: 4.24.1
   tailwind-merge: 3.7.3
   tailwindcss: 4.3.5
-  tw-animate-css: 1.4.0
+  tw-animate-css: 1.5.0
   typescript: 7.0.2
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
   vite-plugin-istanbul: ^9.0.1
-  vite-plus: 1.9.0
-  wrangler: 4.171.1
+  vite-plus: 1.11.0
+  wrangler: 4.175.0
   zustand: 5.1.0
   vitest: 5.1.2
 overrides:
