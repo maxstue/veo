@@ -4,6 +4,7 @@ import { organization } from 'better-auth/plugins';
 import { tanstackStartCookies } from 'better-auth/tanstack-start';
 import { env, waitUntil } from 'cloudflare:workers';
 
+import { allowedHosts } from '#/app/allowed-hosts';
 import { createDatabase } from '#/shared/lib/db/client';
 import * as authSchema from '#/shared/lib/db/schema/auth';
 import * as veoSchema from '#/shared/lib/db/schema/veo';
@@ -24,7 +25,7 @@ function createAuth(runtime: Cloudflare.Env) {
   return betterAuth({
     appName: 'Veo',
     baseURL: {
-      allowedHosts: ['veo.justmax.xyz', 'veo.maxstue2304-aaa.workers.dev', 'localhost:5173'],
+      allowedHosts,
     },
     secret: runtime.BETTER_AUTH_SECRET,
     database: drizzleAdapter(createDatabase(runtime.DB), {
