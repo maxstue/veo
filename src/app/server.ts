@@ -3,11 +3,15 @@ import { wrapFetchWithSentry } from '@sentry/tanstackstart-react';
 import handler from '@tanstack/react-start/server-entry';
 
 export { GameSession } from '#/app/game-session/live/durable-object';
+import { isAllowedRequestHost, misdirectedRequestResponse } from '#/app/allowed-hosts';
 import { isGameSessionSocketRequest, proxyGameSessionSocket } from '#/app/game-session/live/socket.server';
 import { sanitizeUrl } from '#/shared/lib/observability/privacy';
 
 const applicationHandler = wrapFetchWithSentry({
   async fetch(request) {
+    if (!isAllowedRequestHost(request)) {
+      return misdirectedRequestResponse();
+    }
     if (isGameSessionSocketRequest(request)) {
       return proxyGameSessionSocket(request);
     }
